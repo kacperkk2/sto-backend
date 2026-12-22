@@ -348,12 +348,24 @@ public class Round {
 
 	/** Makes the choices public and applies their effects; the same effect on one player counts once. */
 	void applyCards() {
+		// who bets first (a Peek target, the Open bet event's leader) cannot peek: a valid peeker always
+		// bets after their target, so peeks never form cycles
+		Set<String> betsFirst = new HashSet<>(publicOpenBettorIds);
+		cardChoices.values().stream()
+				.filter(p -> p.card() == Card.PEEK)
+				.forEach(p -> betsFirst.add(p.targetId()));
 		for (String id : participantIds) {
 			PlayedCard played = cardChoices.get(id);
 			if (played == null) {
 				continue;
 			}
+			if (played.card() == Card.PEEK && betsFirst.contains(id)) {
+				played = played.asVoided();
+			}
 			playedCards.add(played);
+			if (played.voided()) {
+				continue;
+			}
 			switch (played.card()) {
 				case VA_BANQUE -> allInCardIds.add(played.targetId());
 				case DOUBLE -> doubledCardIds.add(played.playerId());

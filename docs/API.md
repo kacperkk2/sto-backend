@@ -22,7 +22,7 @@ type RoundPhase = 'CARDS' | 'VA_BANQUE_PICK' | 'OPEN_BET' | 'BETTING' | 'COPY_PI
 type Card = 'VA_BANQUE' | 'DOUBLE' | 'PEEK' | 'COPY' | 'BLITZ' | 'TAX'; // DOUBLE, COPY: self; others: another player
 
 interface Bet { onA: number; onB: number; }          // sum 100, step 5
-interface PlayedCard { playerId: string; card: Card; targetId: string; } // self cards: targetId = playerId
+interface PlayedCard { playerId: string; card: Card; targetId: string; voided: boolean; } // self cards: targetId = playerId; voided: used up without effect (PEEK of a player who bets first)
 interface GameSettings { rounds: number; eventChance: number; betSeconds: number; lastRoundDouble: boolean; events: RoundEvent[]; cards: Card[]; cardSeconds: number; scenario: string; }
 interface ScenarioDto { id: string; name: string; count: number; random: boolean; } // count = questions in the scenario; random: false = file order
 
@@ -152,7 +152,7 @@ type ErrorCode = 'ROOM_NOT_FOUND' | 'ROOM_CLOSED' | 'NICK_TAKEN' | 'UNAUTHORIZED
 [CARDS cardSeconds] → [VA_BANQUE_PICK 10 s] → [OPEN_BET betSeconds] → BETTING betSeconds (BLITZ: min(betSeconds, 15)) → [COPY_PICK 15 s] → REVEALED --host: rounds/next--> next round | FINISHED
 ```
 
-- **CARDS** (regular rounds only, when a participant still holds cards): everyone with cards plays one (`card`) or passes (`card/pass`), without seeing the others' choices; ends early once all decided, on timeout who did not decide passes. Then the played cards are used up (also those without effect), become public in `playedCards` and add their effects; the same effect twice on one player counts once.
+- **CARDS** (regular rounds only, when a participant still holds cards): everyone with cards plays one (`card`) or passes (`card/pass`), without seeing the others' choices; ends early once all decided, on timeout who did not decide passes. Then the played cards are used up (also those without effect), become public in `playedCards` and add their effects; the same effect twice on one player counts once. A PEEK card of a player who bets first (a PEEK target or the OPEN_BET event leader) is `voided`: used up, no effect.
 - **VA_BANQUE_PICK:** if the chooser misses the time, the target is random.
 - **OPEN_BET** (when `openBettorIds` is not empty): the open bettors bet at the same time, bindingly; if one misses the time, they get 50/50 (random 100/0 if they must go all in). When the phase ends, the event leader's bet becomes public (`openBets`) and each PEEK target's bet reaches only the peeking player (`seenBets`).
 - **BETTING:** ends early once everyone has acted. Until then a player may take back their own bet (`DELETE bet`) and counts as not done again, except binding open bets and Blitz card targets after their own deadline.
