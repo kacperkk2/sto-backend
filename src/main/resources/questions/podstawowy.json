@@ -600,6 +600,286 @@
         "„Ostatnia Wieczerza”"
       ],
       "correct": 1
+    },
+    {
+      "id": "geo-15",
+      "category": "Geografia",
+      "text": "Które miasto leży bardziej na południe?",
+      "answers": ["Rzym", "Madryt"],
+      "correct": 1
+    },
+    {
+      "id": "geo-16",
+      "category": "Geografia",
+      "text": "Które państwo ma większą powierzchnię?",
+      "answers": ["Argentyna", "Kazachstan"],
+      "correct": 0
+    },
+    {
+      "id": "geo-17",
+      "category": "Geografia",
+      "text": "Która rzeka jest dłuższa?",
+      "answers": ["Dunaj", "Wołga"],
+      "correct": 1
+    },
+    {
+      "id": "geo-18",
+      "category": "Geografia",
+      "text": "Które miasto ma więcej mieszkańców?",
+      "answers": ["Poznań", "Gdańsk"],
+      "correct": 0
+    },
+    {
+      "id": "geo-19",
+      "category": "Geografia",
+      "text": "Która stolica leży bardziej na wschód?",
+      "answers": ["Wilno", "Mińsk"],
+      "correct": 1
+    },
+    {
+      "id": "geo-20",
+      "category": "Geografia",
+      "text": "Które morze ma większą powierzchnię?",
+      "answers": ["Morze Czarne", "Morze Bałtyckie"],
+      "correct": 0
+    },
+    {
+      "id": "geo-21",
+      "category": "Geografia",
+      "text": "Które województwo ma większą powierzchnię?",
+      "answers": ["Wielkopolskie", "Mazowieckie"],
+      "correct": 1
+    },
+    {
+      "id": "geo-22",
+      "category": "Geografia",
+      "text": "Które państwo ma więcej mieszkańców?",
+      "answers": ["Nigeria", "Rosja"],
+      "correct": 0
+    },
+    {
+      "id": "his-11",
+      "category": "Historia",
+      "text": "Co wydarzyło się wcześniej?",
+      "answers": ["Zjazd gnieźnieński", "Bitwa pod Cedynią"],
+      "correct": 1
+    },
+    {
+      "id": "his-12",
+      "category": "Historia",
+      "text": "Co wydarzyło się wcześniej?",
+      "answers": ["Pierwszy rozbiór Polski", "Ogłoszenie niepodległości USA"],
+      "correct": 0
+    },
+    {
+      "id": "his-13",
+      "category": "Historia",
+      "text": "Co wydarzyło się wcześniej?",
+      "answers": ["Wiosna Ludów", "Powstanie listopadowe"],
+      "correct": 1
+    },
+    {
+      "id": "his-14",
+      "category": "Historia",
+      "text": "Który król dłużej panował w Polsce?",
+      "answers": ["Władysław Jagiełło", "Zygmunt Stary"],
+      "correct": 0
+    },
+    {
+      "id": "his-15",
+      "category": "Historia",
+      "text": "Do czego Polska wstąpiła wcześniej?",
+      "answers": ["Unia Europejska", "NATO"],
+      "correct": 1
+    },
+    {
+      "id": "his-16",
+      "category": "Historia",
+      "text": "Kto był pierwszym prezydentem II Rzeczypospolitej?",
+      "answers": ["Gabriel Narutowicz", "Stanisław Wojciechowski"],
+      "correct": 0
+    },
+    {
+      "id": "his-17",
+      "category": "Historia",
+      "text": "Co wydarzyło się wcześniej?",
+      "answers": ["Koniec I wojny światowej", "Rewolucja październikowa w Rosji"],
+      "correct": 1
+    },
+    {
+      "id": "nau-12",
+      "category": "Nauka",
+      "text": "Na której planecie jest wyższa średnia temperatura powierzchni?",
+      "answers": ["Wenus", "Merkury"],
+      "correct": 0
+    },
+    {
+      "id": "nau-13",
+      "category": "Nauka",
+      "text": "Ile chromosomów ma typowa komórka człowieka?",
+      "answers": ["48", "46"],
+      "correct": 1
+    },
+    {
+      "id": "nau-14",
+      "category": "Nauka",
+      "text": "Co waży więcej u dorosłego człowieka?",
+      "answers": ["Skóra", "Wątroba"],
+      "correct": 0
+    },
+    {
+      "id": "nau-15",
+      "category": "Nauka",
+      "text": "Która planeta ma krótszą dobę?",
+      "answers": ["Ziemia", "Jowisz"],
+      "correct": 1
+    },
+    {
+      "id": "nau-16",
+      "category": "Nauka",
+      "text": "Przy jakiej temperaturze skale Celsjusza i Fahrenheita pokazują tę samą wartość?",
+      "answers": ["-40", "-32"],
+      "correct": 0
+    },
+    {
+      "id": "nau-17",
+      "category": "Nauka",
+      "text": "Która grupa krwi to uniwersalny dawca?",
+      "answers": ["AB Rh+", "0 Rh−"],
+      "correct": 1
+    },
+    {
+      "id": "prz-08",
+      "category": "Przyroda",
+      "text": "Ile serc ma ośmiornica?",
+      "answers": ["3", "1"],
+      "correct": 0
+    },
+    {
+      "id": "prz-09",
+      "category": "Przyroda",
+      "text": "Które zwierzę jest ssakiem?",
+      "answers": ["Pingwin", "Nietoperz"],
+      "correct": 1
+    },
+    {
+      "id": "prz-10",
+      "category": "Przyroda",
+      "text": "Które zwierzę jest zwykle cięższe (dorosły samiec)?",
+      "answers": ["Żubr", "Niedźwiedź polarny"],
+      "correct": 0
+    },
+    {
+      "id": "prz-11",
+      "category": "Przyroda",
+      "text": "Który ssak składa jaja?",
+      "answers": ["Kret", "Dziobak"],
+      "correct": 1
+    },
+    {
+      "id": "prz-12",
+      "category": "Przyroda",
+      "text": "Które zwierzę ma dłuższą ciążę?",
+      "answers": ["Słoń", "Żyrafa"],
+      "correct": 0
+    },
+    {
+      "id": "prz-13",
+      "category": "Przyroda",
+      "text": "Które zwierzę jest gadem?",
+      "answers": ["Salamandra", "Żółw"],
+      "correct": 1
+    },
+    {
+      "id": "spo-09",
+      "category": "Sport",
+      "text": "Jaki dystans ma maraton?",
+      "answers": ["42,195 km", "40,195 km"],
+      "correct": 0
+    },
+    {
+      "id": "spo-10",
+      "category": "Sport",
+      "text": "Ile setów trzeba wygrać, żeby wygrać mecz siatkówki?",
+      "answers": ["4", "3"],
+      "correct": 1
+    },
+    {
+      "id": "spo-11",
+      "category": "Sport",
+      "text": "Z którym krajem Polska współorganizowała Euro 2012?",
+      "answers": ["Ukraina", "Czechy"],
+      "correct": 0
+    },
+    {
+      "id": "spo-12",
+      "category": "Sport",
+      "text": "Kto wygrał więcej turniejów Wielkiego Szlema w singlu?",
+      "answers": ["Rafael Nadal", "Novak Djokovic"],
+      "correct": 1
+    },
+    {
+      "id": "spo-13",
+      "category": "Sport",
+      "text": "Ile trwa runda w zawodowym boksie mężczyzn?",
+      "answers": ["3 minuty", "2 minuty"],
+      "correct": 0
+    },
+    {
+      "id": "spo-14",
+      "category": "Sport",
+      "text": "Kto wygrał pierwsze piłkarskie mistrzostwa świata?",
+      "answers": ["Brazylia", "Urugwaj"],
+      "correct": 1
+    },
+    {
+      "id": "kul-11",
+      "category": "Kultura",
+      "text": "Kto napisał „Ferdydurke”?",
+      "answers": ["Witold Gombrowicz", "Bruno Schulz"],
+      "correct": 0
+    },
+    {
+      "id": "kul-12",
+      "category": "Kultura",
+      "text": "Kto skomponował operę „Halka”?",
+      "answers": ["Karol Szymanowski", "Stanisław Moniuszko"],
+      "correct": 1
+    },
+    {
+      "id": "kul-13",
+      "category": "Kultura",
+      "text": "Kto namalował „Gwiaździstą noc”?",
+      "answers": ["Vincent van Gogh", "Claude Monet"],
+      "correct": 0
+    },
+    {
+      "id": "kul-14",
+      "category": "Kultura",
+      "text": "Kto napisał „Wesele”?",
+      "answers": ["Stefan Żeromski", "Stanisław Wyspiański"],
+      "correct": 1
+    },
+    {
+      "id": "kul-15",
+      "category": "Kultura",
+      "text": "Co powstało wcześniej?",
+      "answers": ["„Hamlet” Szekspira", "„Don Kichot” Cervantesa"],
+      "correct": 0
+    },
+    {
+      "id": "kul-16",
+      "category": "Kultura",
+      "text": "Kto wyreżyserował „Pianistę”?",
+      "answers": ["Andrzej Wajda", "Roman Polański"],
+      "correct": 1
+    },
+    {
+      "id": "kul-17",
+      "category": "Kultura",
+      "text": "Kto napisał sagę o wiedźminie?",
+      "answers": ["Andrzej Sapkowski", "Jacek Dukaj"],
+      "correct": 0
     }
   ]
 }
