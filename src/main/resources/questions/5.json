@@ -1,0 +1,1005 @@
+{
+  "name": "Zestaw 5",
+  "questions": [
+    {
+      "id": "s5-geo-01",
+      "category": "Geografia",
+      "text": "Jaka jest stolica Argentyny?",
+      "answers": [
+        "Buenos Aires",
+        "Montevideo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-geo-02",
+      "category": "Geografia",
+      "text": "Które państwo leży w Azji Środkowej?",
+      "answers": [
+        "Uzbekistan",
+        "Azerbejdżan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-geo-03",
+      "category": "Geografia",
+      "text": "Jaka jest stolica Szkocji?",
+      "answers": [
+        "Glasgow",
+        "Edynburg"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-geo-04",
+      "category": "Geografia",
+      "text": "Jak nazywa się cieśnina między Azją a Ameryką Północną?",
+      "answers": [
+        "Beringa",
+        "Magellana"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-geo-05",
+      "category": "Geografia",
+      "text": "W którym kraju leży skalne miasto Petra?",
+      "answers": [
+        "Jordania",
+        "Izrael"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-geo-06",
+      "category": "Geografia",
+      "text": "Nad jaką rzeką leży Rzeszów?",
+      "answers": [
+        "Wisłok",
+        "San"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-geo-07",
+      "category": "Geografia",
+      "text": "W którym kraju jest najwyższy wodospad świata, Salto Ángel?",
+      "answers": [
+        "Wenezuela",
+        "Gujana"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-geo-08",
+      "category": "Geografia",
+      "text": "Która wyspa należy do Grecji?",
+      "answers": [
+        "Kreta",
+        "Malta"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-geo-09",
+      "category": "Geografia",
+      "text": "Jaki jest najwyższy szczyt Ameryki Południowej?",
+      "answers": [
+        "Chimborazo",
+        "Aconcagua"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-geo-10",
+      "category": "Geografia",
+      "text": "W którym województwie leży Zakopane?",
+      "answers": [
+        "Śląskim",
+        "Małopolskim"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-geo-11",
+      "category": "Geografia",
+      "text": "Jaka jest stolica Kenii?",
+      "answers": [
+        "Mombasa",
+        "Nairobi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-geo-12",
+      "category": "Geografia",
+      "text": "Które morze należy do Oceanu Spokojnego?",
+      "answers": [
+        "Morze Sargassowe",
+        "Morze Japońskie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-geo-13",
+      "category": "Geografia",
+      "text": "W którym kraju znajduje się świątynia Angkor Wat?",
+      "answers": [
+        "Kambodża",
+        "Laos"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-geo-14",
+      "category": "Geografia",
+      "text": "Na którym półwyspie leżą Hiszpania i Portugalia?",
+      "answers": [
+        "Apenińskim",
+        "Iberyjskim"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-geo-15",
+      "category": "Geografia",
+      "text": "Jaka jest stolica Wietnamu?",
+      "answers": [
+        "Ho Chi Minh",
+        "Hanoi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-his-01",
+      "category": "Historia",
+      "text": "Kto był pierwszym królem elekcyjnym Polski?",
+      "answers": [
+        "Stefan Batory",
+        "Henryk Walezy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-his-02",
+      "category": "Historia",
+      "text": "Kto wprowadził stan wojenny w Polsce w 1981 roku?",
+      "answers": [
+        "Edward Gierek",
+        "Wojciech Jaruzelski"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-his-03",
+      "category": "Historia",
+      "text": "Która bitwa ostatecznie zakończyła epokę napoleońską?",
+      "answers": [
+        "Pod Waterloo",
+        "Pod Borodino"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-his-04",
+      "category": "Historia",
+      "text": "Która władczyni Egiptu według tradycji zginęła od ukąszenia węża?",
+      "answers": [
+        "Kleopatra VII",
+        "Hatszepsut"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-his-05",
+      "category": "Historia",
+      "text": "Z jakiego miasta pochodził Marco Polo?",
+      "answers": [
+        "Z Wenecji",
+        "Z Genui"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-his-06",
+      "category": "Historia",
+      "text": "W którym roku wybuchła I wojna światowa?",
+      "answers": [
+        "1914",
+        "1912"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-his-07",
+      "category": "Historia",
+      "text": "Kto przewodził indyjskiemu ruchowi niepodległościowemu metodą biernego oporu?",
+      "answers": [
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-his-08",
+      "category": "Historia",
+      "text": "Kto był wielkim mistrzem krzyżackim w czasie bitwy pod Grunwaldem?",
+      "answers": [
+        "Ulrich von Jungingen",
+        "Konrad von Wallenrode"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-his-09",
+      "category": "Historia",
+      "text": "Kto jako pierwszy wyszedł w otwartą przestrzeń kosmiczną?",
+      "answers": [
+        "Aleksiej Leonow",
+        "Neil Armstrong"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-his-10",
+      "category": "Historia",
+      "text": "Kto był pierwszym Polakiem w kosmosie?",
+      "answers": [
+        "Mirosław Hermaszewski",
+        "Sławosz Uznański-Wiśniewski"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-his-11",
+      "category": "Historia",
+      "text": "Kto koronował się na cesarza Francuzów w 1804 roku?",
+      "answers": [
+        "Napoleon Bonaparte",
+        "Ludwik Filip"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-his-12",
+      "category": "Historia",
+      "text": "Ile lat faktycznie trwała wojna stuletnia?",
+      "answers": [
+        "116",
+        "100"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-his-13",
+      "category": "Historia",
+      "text": "W którym mieście spalono Joannę d’Arc?",
+      "answers": [
+        "W Orleanie",
+        "W Rouen"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-his-14",
+      "category": "Historia",
+      "text": "Jak nazywała się stolica Azteków?",
+      "answers": [
+        "Tenochtitlan",
+        "Cuzco"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-his-15",
+      "category": "Historia",
+      "text": "Gdzie w lutym 1945 roku spotkali się przywódcy Wielkiej Trójki?",
+      "answers": [
+        "W Poczdamie",
+        "W Jałcie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-his-16",
+      "category": "Historia",
+      "text": "Kto był Naczelnikiem Państwa w odrodzonej Polsce?",
+      "answers": [
+        "Józef Piłsudski",
+        "Roman Dmowski"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-his-17",
+      "category": "Historia",
+      "text": "Która epoka była wcześniej?",
+      "answers": [
+        "Epoka żelaza",
+        "Epoka brązu"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-nau-01",
+      "category": "Nauka",
+      "text": "Jaki pierwiastek ma symbol W?",
+      "answers": [
+        "Wolfram",
+        "Wanad"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-nau-02",
+      "category": "Nauka",
+      "text": "Ile wynosi 7 × 8?",
+      "answers": [
+        "54",
+        "56"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-nau-03",
+      "category": "Nauka",
+      "text": "Ile stopni ma kąt prosty?",
+      "answers": [
+        "100",
+        "90"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-nau-04",
+      "category": "Nauka",
+      "text": "Gdzie powstają czerwone krwinki u dorosłego człowieka?",
+      "answers": [
+        "W szpiku kostnym",
+        "W sercu"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-nau-05",
+      "category": "Nauka",
+      "text": "Jaka jest prawidłowa temperatura ciała człowieka?",
+      "answers": [
+        "Około 38,6 °C",
+        "Około 36,6 °C"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-nau-06",
+      "category": "Nauka",
+      "text": "Jak nazywa się galaktyka, w której leży Układ Słoneczny?",
+      "answers": [
+        "Andromeda",
+        "Droga Mleczna"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-nau-07",
+      "category": "Nauka",
+      "text": "Co powstaje, gdy światło białe przejdzie przez pryzmat?",
+      "answers": [
+        "Widmo barw",
+        "Światło spolaryzowane"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-nau-08",
+      "category": "Nauka",
+      "text": "Kto opatentował telefon w 1876 roku?",
+      "answers": [
+        "Guglielmo Marconi",
+        "Alexander Graham Bell"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-nau-09",
+      "category": "Nauka",
+      "text": "Ile wynosi 15% z 200?",
+      "answers": [
+        "25",
+        "30"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-nau-10",
+      "category": "Nauka",
+      "text": "Kto stworzył heliocentryczny model Układu Słonecznego?",
+      "answers": [
+        "Johannes Kepler",
+        "Mikołaj Kopernik"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-nau-11",
+      "category": "Nauka",
+      "text": "Niedobór której witaminy powoduje szkorbut?",
+      "answers": [
+        "C",
+        "B12"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-nau-12",
+      "category": "Nauka",
+      "text": "Dlaczego niebo jest niebieskie?",
+      "answers": [
+        "Przez odbicie światła od oceanów",
+        "Przez rozpraszanie światła w atmosferze"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-nau-13",
+      "category": "Nauka",
+      "text": "Jak nazywa się przyrząd do pomiaru ciśnienia atmosferycznego?",
+      "answers": [
+        "Barometr",
+        "Higrometr"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-nau-14",
+      "category": "Nauka",
+      "text": "Jaka jest liczba atomowa węgla?",
+      "answers": [
+        "6",
+        "12"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-nau-15",
+      "category": "Nauka",
+      "text": "Jak nazywa się zielony barwnik roślin?",
+      "answers": [
+        "Chlorofil",
+        "Karoten"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-nau-16",
+      "category": "Nauka",
+      "text": "Jak nazywa się przejście ciała stałego w gaz z pominięciem cieczy?",
+      "answers": [
+        "Sublimacja",
+        "Kondensacja"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-nau-17",
+      "category": "Nauka",
+      "text": "Ile kręgów szyjnych ma człowiek?",
+      "answers": [
+        "12",
+        "7"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-prz-01",
+      "category": "Przyroda",
+      "text": "Które zwierzę jest bliżej spokrewnione z człowiekiem?",
+      "answers": [
+        "Goryl",
+        "Szympans"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-prz-02",
+      "category": "Przyroda",
+      "text": "Który owad świeci nocą?",
+      "answers": [
+        "Świetlik",
+        "Ćma"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-prz-03",
+      "category": "Przyroda",
+      "text": "Które zwierzę uchodzi za najwolniejszego ssaka?",
+      "answers": [
+        "Pangolin",
+        "Leniwiec"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-prz-04",
+      "category": "Przyroda",
+      "text": "Owoce którego drzewa są jadalne?",
+      "answers": [
+        "Kasztanowca zwyczajnego",
+        "Kasztana jadalnego"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-prz-05",
+      "category": "Przyroda",
+      "text": "Jaki ssak morski żyje w Bałtyku?",
+      "answers": [
+        "Foka szara",
+        "Mors"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-prz-06",
+      "category": "Przyroda",
+      "text": "Jaki jest najmniejszy ptak Polski?",
+      "answers": [
+        "Modraszka",
+        "Mysikrólik"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-prz-07",
+      "category": "Przyroda",
+      "text": "Który płaz ma w skórze silną truciznę?",
+      "answers": [
+        "Liściołaz żółty",
+        "Rzekotka drzewna"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-prz-08",
+      "category": "Przyroda",
+      "text": "Który owoc nazywany jest w Azji „królem owoców”?",
+      "answers": [
+        "Durian",
+        "Liczi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-prz-09",
+      "category": "Przyroda",
+      "text": "Która ryba wraca na tarło do rzeki, w której się wylęgła?",
+      "answers": [
+        "Dorsz",
+        "Łosoś"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-prz-10",
+      "category": "Przyroda",
+      "text": "Który ptak odbywa najdłuższe wędrówki?",
+      "answers": [
+        "Gęś gęgawa",
+        "Rybitwa popielata"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-prz-11",
+      "category": "Przyroda",
+      "text": "Który kwiat zakwita w Polsce jako jeden z pierwszych, czasem jeszcze w śniegu?",
+      "answers": [
+        "Słonecznik",
+        "Przebiśnieg"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-prz-12",
+      "category": "Przyroda",
+      "text": "Czym głównie żywi się mrówkojad?",
+      "answers": [
+        "Mrówkami i termitami",
+        "Owocami"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-prz-13",
+      "category": "Przyroda",
+      "text": "Jak nazywa się samiec kury?",
+      "answers": [
+        "Kogut",
+        "Kaczor"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-prz-14",
+      "category": "Przyroda",
+      "text": "Która część kwiatu wytwarza pyłek?",
+      "answers": [
+        "Pręcik",
+        "Słupek"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-prz-15",
+      "category": "Przyroda",
+      "text": "Który ptak najlepiej naśladuje ludzką mowę?",
+      "answers": [
+        "Kos",
+        "Papuga żako"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-prz-16",
+      "category": "Przyroda",
+      "text": "Które drzewo najczęściej rośnie w polskich lasach?",
+      "answers": [
+        "Świerk pospolity",
+        "Sosna zwyczajna"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-prz-17",
+      "category": "Przyroda",
+      "text": "Ile mniej więcej trwa ciąża u kota?",
+      "answers": [
+        "5 miesięcy",
+        "2 miesiące"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-spo-01",
+      "category": "Sport",
+      "text": "Kto zdobył Złotą Piłkę w 2018 roku?",
+      "answers": [
+        "Antoine Griezmann",
+        "Luka Modrić"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-spo-02",
+      "category": "Sport",
+      "text": "Co oznacza żółta flaga w Formule 1?",
+      "answers": [
+        "Ostatnie okrążenie",
+        "Niebezpieczeństwo na torze"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-spo-03",
+      "category": "Sport",
+      "text": "W jakim sporcie rywalizuje się o Puchar Stanleya?",
+      "answers": [
+        "Koszykówka",
+        "Hokej na lodzie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-spo-04",
+      "category": "Sport",
+      "text": "Na jakiej wysokości zawieszona jest siatka w siatkówce mężczyzn?",
+      "answers": [
+        "2,24 m",
+        "2,43 m"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-spo-05",
+      "category": "Sport",
+      "text": "W jakiej konkurencji Robert Korzeniowski zdobył cztery złote medale olimpijskie?",
+      "answers": [
+        "Chód sportowy",
+        "Bieg przełajowy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-spo-06",
+      "category": "Sport",
+      "text": "Kto strzelił najwięcej goli w historii mistrzostw świata w piłce nożnej?",
+      "answers": [
+        "Pelé",
+        "Miroslav Klose"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-spo-07",
+      "category": "Sport",
+      "text": "Jaką wysokość ma bramka piłkarska?",
+      "answers": [
+        "2,14 m",
+        "2,44 m"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-spo-08",
+      "category": "Sport",
+      "text": "Który Polak zdobył najwięcej tytułów indywidualnego mistrza świata na żużlu?",
+      "answers": [
+        "Bartosz Zmarzlik",
+        "Tomasz Gollob"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-spo-09",
+      "category": "Sport",
+      "text": "Jaką bronią walczy się w szermierce obok floretu i szabli?",
+      "answers": [
+        "Rapierem",
+        "Szpadą"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-spo-10",
+      "category": "Sport",
+      "text": "W jakich krajach rozgrywany jest Turniej Czterech Skoczni?",
+      "answers": [
+        "W Niemczech i Austrii",
+        "W Norwegii i Finlandii"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-spo-11",
+      "category": "Sport",
+      "text": "Jak nazywa się stadion FC Barcelony?",
+      "answers": [
+        "Camp Nou",
+        "Santiago Bernabéu"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-spo-12",
+      "category": "Sport",
+      "text": "Ilu zawodników drużyny broniącej jest na boisku w baseballu?",
+      "answers": [
+        "11",
+        "9"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-spo-13",
+      "category": "Sport",
+      "text": "Ile punktów daje gra perfekcyjna w kręglach?",
+      "answers": [
+        "250",
+        "300"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-spo-14",
+      "category": "Sport",
+      "text": "Który Polak jako pierwszy w erze open zagrał w półfinale Wimbledonu w singlu mężczyzn?",
+      "answers": [
+        "Hubert Hurkacz",
+        "Jerzy Janowicz"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-spo-15",
+      "category": "Sport",
+      "text": "Ile metrów ma okrążenie standardowej bieżni lekkoatletycznej po pierwszym torze?",
+      "answers": [
+        "500",
+        "400"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-spo-16",
+      "category": "Sport",
+      "text": "Kto wygrał Tour de France w 2024 roku?",
+      "answers": [
+        "Tadej Pogačar",
+        "Jonas Vingegaard"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-spo-17",
+      "category": "Sport",
+      "text": "W jakiej dyscyplinie startuje Natalia Partyka?",
+      "answers": [
+        "Tenis stołowy",
+        "Łucznictwo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-kul-01",
+      "category": "Kultura",
+      "text": "Kto napisał „Hrabiego Monte Christo”?",
+      "answers": [
+        "Aleksander Dumas (ojciec)",
+        "Victor Hugo"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-kul-02",
+      "category": "Kultura",
+      "text": "Kto namalował „Pocałunek” w swoim „złotym okresie”?",
+      "answers": [
+        "Alfons Mucha",
+        "Gustav Klimt"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-kul-03",
+      "category": "Kultura",
+      "text": "Kto skomponował balet „Jezioro łabędzie”?",
+      "answers": [
+        "Siergiej Rachmaninow",
+        "Piotr Czajkowski"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-kul-04",
+      "category": "Kultura",
+      "text": "Kto napisał „Dumę i uprzedzenie”?",
+      "answers": [
+        "Charlotte Brontë",
+        "Jane Austen"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-kul-05",
+      "category": "Kultura",
+      "text": "Kto napisał „Sto lat samotności”?",
+      "answers": [
+        "Gabriel García Márquez",
+        "Jorge Luis Borges"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-kul-06",
+      "category": "Kultura",
+      "text": "Kto jest autorką „Nad Niemnem”?",
+      "answers": [
+        "Gabriela Zapolska",
+        "Eliza Orzeszkowa"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-kul-07",
+      "category": "Kultura",
+      "text": "Kto wyreżyserował „Misia”?",
+      "answers": [
+        "Sylwester Chęciński",
+        "Stanisław Bareja"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-kul-08",
+      "category": "Kultura",
+      "text": "Jak wabił się pies w „Czterech pancernych i psie”?",
+      "answers": [
+        "Reks",
+        "Szarik"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-kul-09",
+      "category": "Kultura",
+      "text": "Który zespół wykonuje „Jolka, Jolka pamiętasz”?",
+      "answers": [
+        "Perfect",
+        "Budka Suflera"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-kul-10",
+      "category": "Kultura",
+      "text": "Kto napisał „Hobbita”?",
+      "answers": [
+        "Terry Pratchett",
+        "J.R.R. Tolkien"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-kul-11",
+      "category": "Kultura",
+      "text": "Kto wyreżyserował „Avatara”?",
+      "answers": [
+        "Ridley Scott",
+        "James Cameron"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-kul-12",
+      "category": "Kultura",
+      "text": "Jak ma na imię siostra Jasia w baśni o chatce z piernika?",
+      "answers": [
+        "Kasia",
+        "Małgosia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-kul-13",
+      "category": "Kultura",
+      "text": "Kto stworzył Koziołka Matołka?",
+      "answers": [
+        "Jan Grabowski",
+        "Kornel Makuszyński"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-kul-14",
+      "category": "Kultura",
+      "text": "W którym mieście znajduje się opera La Scala?",
+      "answers": [
+        "W Mediolanie",
+        "W Neapolu"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-kul-15",
+      "category": "Kultura",
+      "text": "Kto namalował „Babie lato”?",
+      "answers": [
+        "Leon Wyczółkowski",
+        "Józef Chełmoński"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s5-kul-16",
+      "category": "Kultura",
+      "text": "Który film zdobył Oscara dla najlepszego filmu w 2020 roku?",
+      "answers": [
+        "„Parasite”",
+        "„1917”"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s5-kul-17",
+      "category": "Kultura",
+      "text": "Kto napisał „Dżumę”?",
+      "answers": [
+        "Albert Camus",
+        "Jean-Paul Sartre"
+      ],
+      "correct": 0
+    }
+  ]
+}

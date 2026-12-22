@@ -1,0 +1,1005 @@
+{
+  "name": "Zestaw 4",
+  "questions": [
+    {
+      "id": "s4-geo-01",
+      "category": "Geografia",
+      "text": "Jaka jest stolica Kanady?",
+      "answers": [
+        "Ottawa",
+        "Toronto"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-geo-02",
+      "category": "Geografia",
+      "text": "Jaka jest stolica Maroka?",
+      "answers": [
+        "Casablanca",
+        "Rabat"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-geo-03",
+      "category": "Geografia",
+      "text": "Na fladze którego państwa jest cedr?",
+      "answers": [
+        "Cypru",
+        "Libanu"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-geo-04",
+      "category": "Geografia",
+      "text": "Nad jaką rzeką leży Lublin?",
+      "answers": [
+        "Wieprz",
+        "Bystrzyca"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-geo-05",
+      "category": "Geografia",
+      "text": "Która pustynia w Chile należy do najsuchszych miejsc na Ziemi?",
+      "answers": [
+        "Atakama",
+        "Kalahari"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-geo-06",
+      "category": "Geografia",
+      "text": "W którym kraju leży fiord Geiranger?",
+      "answers": [
+        "Szkocja",
+        "Norwegia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-geo-07",
+      "category": "Geografia",
+      "text": "Które państwo jest w całości otoczone przez RPA?",
+      "answers": [
+        "Lesotho",
+        "Eswatini"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-geo-08",
+      "category": "Geografia",
+      "text": "Jaka jest stolica Słowacji?",
+      "answers": [
+        "Bratysława",
+        "Koszyce"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-geo-09",
+      "category": "Geografia",
+      "text": "Lustro wody którego akwenu leży najniżej na Ziemi?",
+      "answers": [
+        "Morze Martwe",
+        "Morze Kaspijskie"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-geo-10",
+      "category": "Geografia",
+      "text": "Jaki jest najwyższy szczyt Tatr?",
+      "answers": [
+        "Łomnica",
+        "Gerlach"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-geo-11",
+      "category": "Geografia",
+      "text": "Nad którym jeziorem leży Giżycko?",
+      "answers": [
+        "Niegocin",
+        "Wigry"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-geo-12",
+      "category": "Geografia",
+      "text": "W którym państwie leży Dubaj?",
+      "answers": [
+        "Katar",
+        "Zjednoczone Emiraty Arabskie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-geo-13",
+      "category": "Geografia",
+      "text": "Nad jaką rzeką leży Lizbona?",
+      "answers": [
+        "Duero",
+        "Tag"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-geo-14",
+      "category": "Geografia",
+      "text": "W którym kraju jest najwięcej starożytnych piramid?",
+      "answers": [
+        "Egipt",
+        "Sudan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-geo-15",
+      "category": "Geografia",
+      "text": "W której miejscowości jest najdalej na północ wysunięty punkt Polski?",
+      "answers": [
+        "Rozewie",
+        "Jastrzębia Góra"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-his-01",
+      "category": "Historia",
+      "text": "Który prezydent USA zginął w zamachu w Dallas?",
+      "answers": [
+        "John F. Kennedy",
+        "William McKinley"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-his-02",
+      "category": "Historia",
+      "text": "W którym roku Polska odzyskała niepodległość?",
+      "answers": [
+        "1918",
+        "1920"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-his-03",
+      "category": "Historia",
+      "text": "Kto był przywódcą rewolucji kubańskiej?",
+      "answers": [
+        "Hugo Chávez",
+        "Fidel Castro"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-his-04",
+      "category": "Historia",
+      "text": "Którą bitwę nazywa się „cudem nad Wisłą”?",
+      "answers": [
+        "Bitwę nad Bzurą",
+        "Bitwę Warszawską"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-his-05",
+      "category": "Historia",
+      "text": "Co wydarzyło się wcześniej w 1944 roku?",
+      "answers": [
+        "Lądowanie w Normandii",
+        "Zdobycie Monte Cassino"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-his-06",
+      "category": "Historia",
+      "text": "Kto był ostatnim przywódcą ZSRR?",
+      "answers": [
+        "Borys Jelcyn",
+        "Michaił Gorbaczow"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-his-07",
+      "category": "Historia",
+      "text": "Która monarchini najdłużej panowała w Wielkiej Brytanii?",
+      "answers": [
+        "Elżbieta II",
+        "Wiktoria"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-his-08",
+      "category": "Historia",
+      "text": "Które miasto według tradycji było pierwszą stolicą Polski?",
+      "answers": [
+        "Płock",
+        "Gniezno"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-his-09",
+      "category": "Historia",
+      "text": "Kim był Spartakus?",
+      "answers": [
+        "Gladiatorem",
+        "Senatorem"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-his-10",
+      "category": "Historia",
+      "text": "Który hetman pokonał Turków pod Chocimiem w 1673 roku?",
+      "answers": [
+        "Jan Sobieski",
+        "Stefan Czarniecki"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-his-11",
+      "category": "Historia",
+      "text": "W którym roku powstał Układ Warszawski?",
+      "answers": [
+        "1955",
+        "1949"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-his-12",
+      "category": "Historia",
+      "text": "Na jakim statku pielgrzymi przypłynęli do Ameryki w 1620 roku?",
+      "answers": [
+        "Mayflower",
+        "Santa María"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-his-13",
+      "category": "Historia",
+      "text": "Kto został pierwszym cesarzem zjednoczonych Niemiec w 1871 roku?",
+      "answers": [
+        "Wilhelm II",
+        "Wilhelm I"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-his-14",
+      "category": "Historia",
+      "text": "Na które miasto zrzucono pierwszą bombę atomową?",
+      "answers": [
+        "Hiroszima",
+        "Nagasaki"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-his-15",
+      "category": "Historia",
+      "text": "Jakie imię przyjął Karol Wojtyła jako papież?",
+      "answers": [
+        "Jan Paweł II",
+        "Jan XXIII"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-his-16",
+      "category": "Historia",
+      "text": "Która cywilizacja jest starsza?",
+      "answers": [
+        "Fenicjanie",
+        "Sumerowie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-his-17",
+      "category": "Historia",
+      "text": "Kto przewodził Chinom w czasie rewolucji kulturalnej?",
+      "answers": [
+        "Mao Zedong",
+        "Deng Xiaoping"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-nau-01",
+      "category": "Nauka",
+      "text": "Jaki pierwiastek ma symbol Pb?",
+      "answers": [
+        "Ołów",
+        "Platyna"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-nau-02",
+      "category": "Nauka",
+      "text": "Co rejestruje sejsmograf?",
+      "answers": [
+        "Drgania skorupy ziemskiej",
+        "Ciśnienie atmosferyczne"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-nau-03",
+      "category": "Nauka",
+      "text": "Która część mózgu odpowiada głównie za równowagę i koordynację ruchów?",
+      "answers": [
+        "Móżdżek",
+        "Rdzeń przedłużony"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-nau-04",
+      "category": "Nauka",
+      "text": "Ile wynosi pierwiastek kwadratowy ze 144?",
+      "answers": [
+        "14",
+        "12"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-nau-05",
+      "category": "Nauka",
+      "text": "Kto sformułował trzy zasady dynamiki?",
+      "answers": [
+        "Isaac Newton",
+        "Galileusz"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-nau-06",
+      "category": "Nauka",
+      "text": "Która liczba jest liczbą pierwszą?",
+      "answers": [
+        "97",
+        "91"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-nau-07",
+      "category": "Nauka",
+      "text": "Jaki gaz tworzy warstwę chroniącą Ziemię przed promieniowaniem UV?",
+      "answers": [
+        "Neon",
+        "Ozon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-nau-08",
+      "category": "Nauka",
+      "text": "Ile mniej więcej litrów krwi ma dorosły człowiek?",
+      "answers": [
+        "5",
+        "9"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-nau-09",
+      "category": "Nauka",
+      "text": "Który metal lepiej przewodzi prąd?",
+      "answers": [
+        "Aluminium",
+        "Miedź"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-nau-10",
+      "category": "Nauka",
+      "text": "Jak nazywa się najmniejsza część pierwiastka zachowująca jego właściwości?",
+      "answers": [
+        "Atom",
+        "Elektron"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-nau-11",
+      "category": "Nauka",
+      "text": "Kto stworzył teorię ewolucji przez dobór naturalny?",
+      "answers": [
+        "Karol Darwin",
+        "Gregor Mendel"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-nau-12",
+      "category": "Nauka",
+      "text": "Ile wynosi 2 do potęgi 10?",
+      "answers": [
+        "1024",
+        "1000"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-nau-13",
+      "category": "Nauka",
+      "text": "Gdzie znajduje się najwięcej słodkiej wody na Ziemi?",
+      "answers": [
+        "W lodowcach i lądolodach",
+        "W jeziorach"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-nau-14",
+      "category": "Nauka",
+      "text": "Jak nazywa się największy księżyc w Układzie Słonecznym?",
+      "answers": [
+        "Ganimedes",
+        "Tytan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-nau-15",
+      "category": "Nauka",
+      "text": "Jak nazywa się jednostka siły w układzie SI?",
+      "answers": [
+        "Paskal",
+        "Niuton"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-nau-16",
+      "category": "Nauka",
+      "text": "Jaki stan skupienia ma suchy lód?",
+      "answers": [
+        "Ciekły",
+        "Stały"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-nau-17",
+      "category": "Nauka",
+      "text": "W jakich jednostkach podaje się głośność dźwięku?",
+      "answers": [
+        "W luksach",
+        "W decybelach"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-prz-01",
+      "category": "Przyroda",
+      "text": "Która ryba uchodzi za najszybszą na świecie?",
+      "answers": [
+        "Żaglica",
+        "Tuńczyk błękitnopłetwy"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-prz-02",
+      "category": "Przyroda",
+      "text": "Ile garbów ma dromader?",
+      "answers": [
+        "1",
+        "2"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-prz-03",
+      "category": "Przyroda",
+      "text": "Które zwierzę jest największym przedstawicielem jeleniowatych?",
+      "answers": [
+        "Jeleń szlachetny",
+        "Łoś"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-prz-04",
+      "category": "Przyroda",
+      "text": "Która roślina jest silnie trująca?",
+      "answers": [
+        "Leszczyna",
+        "Cis pospolity"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-prz-05",
+      "category": "Przyroda",
+      "text": "Który ptak potrafi latać do tyłu?",
+      "answers": [
+        "Koliber",
+        "Jaskółka"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-prz-06",
+      "category": "Przyroda",
+      "text": "Ile rogów ma nosorożec indyjski?",
+      "answers": [
+        "1",
+        "2"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-prz-07",
+      "category": "Przyroda",
+      "text": "Który owoc rośnie na palmie?",
+      "answers": [
+        "Daktyl",
+        "Figa"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-prz-08",
+      "category": "Przyroda",
+      "text": "Liść którego drzewa jest na fladze Kanady?",
+      "answers": [
+        "Klonu",
+        "Jesionu"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-prz-09",
+      "category": "Przyroda",
+      "text": "Który kręgowiec może żyć najdłużej?",
+      "answers": [
+        "Wieloryb grenlandzki",
+        "Rekin polarny"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-prz-10",
+      "category": "Przyroda",
+      "text": "Które zwierzę jest małpą człekokształtną?",
+      "answers": [
+        "Orangutan",
+        "Pawian"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-prz-11",
+      "category": "Przyroda",
+      "text": "Jak nazywa się larwa żaby?",
+      "answers": [
+        "Kijanka",
+        "Poczwarka"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-prz-12",
+      "category": "Przyroda",
+      "text": "Który grzyb rośnie najczęściej pod brzozami?",
+      "answers": [
+        "Koźlarz babka",
+        "Maślak zwyczajny"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-prz-13",
+      "category": "Przyroda",
+      "text": "Który ssak jest najmniejszy w Polsce?",
+      "answers": [
+        "Mysz domowa",
+        "Ryjówka malutka"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-prz-14",
+      "category": "Przyroda",
+      "text": "Które z tych zwierząt jest rybą?",
+      "answers": [
+        "Mątwa",
+        "Konik morski"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-prz-15",
+      "category": "Przyroda",
+      "text": "Które zwierzę ma najsilniejszy zgryz?",
+      "answers": [
+        "Hipopotam",
+        "Krokodyl różańcowy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-prz-16",
+      "category": "Przyroda",
+      "text": "Który owoc jest cytrusem?",
+      "answers": [
+        "Mango",
+        "Pomelo"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-prz-17",
+      "category": "Przyroda",
+      "text": "Skąd flamingi mają różowy kolor?",
+      "answers": [
+        "Od słońca",
+        "Z pożywienia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-spo-01",
+      "category": "Sport",
+      "text": "Kto wygrał Euro 2016?",
+      "answers": [
+        "Walia",
+        "Portugalia"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-spo-02",
+      "category": "Sport",
+      "text": "W jakiej konkurencji Anita Włodarczyk zdobyła trzy złote medale olimpijskie?",
+      "answers": [
+        "Pchnięcie kulą",
+        "Rzut młotem"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-spo-03",
+      "category": "Sport",
+      "text": "W jakiej dyscyplinie rozgrywa się slalom gigant?",
+      "answers": [
+        "Skoki narciarskie",
+        "Narciarstwo alpejskie"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-spo-04",
+      "category": "Sport",
+      "text": "Ile punktów daje trafienie w sam środek tarczy (bullseye) w darcie?",
+      "answers": [
+        "25",
+        "50"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-spo-05",
+      "category": "Sport",
+      "text": "Jak nazywa się serwis w tenisie, którego przeciwnik nie dotknie rakietą?",
+      "answers": [
+        "As serwisowy",
+        "Lob"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-spo-06",
+      "category": "Sport",
+      "text": "Który kraj współorganizował mundial 2002 razem z Japonią?",
+      "answers": [
+        "Korea Południowa",
+        "Tajlandia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-spo-07",
+      "category": "Sport",
+      "text": "Ile minut trwa tercja w hokeju na lodzie?",
+      "answers": [
+        "15",
+        "20"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-spo-08",
+      "category": "Sport",
+      "text": "Kto był trenerem reprezentacji Polski na mundialu w 1974 roku?",
+      "answers": [
+        "Antoni Piechniczek",
+        "Kazimierz Górski"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-spo-09",
+      "category": "Sport",
+      "text": "W jakim sporcie startował Robert Kubica?",
+      "answers": [
+        "Kolarstwo",
+        "Wyścigi samochodowe"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-spo-10",
+      "category": "Sport",
+      "text": "Ile gemów trzeba co najmniej wygrać, żeby wygrać seta w tenisie?",
+      "answers": [
+        "6",
+        "5"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-spo-11",
+      "category": "Sport",
+      "text": "Jak nazywa się finał ligi NFL?",
+      "answers": [
+        "World Series",
+        "Super Bowl"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-spo-12",
+      "category": "Sport",
+      "text": "W jakiej dyscyplinie zasłynął Michael Jordan?",
+      "answers": [
+        "Koszykówka",
+        "Baseball"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-spo-13",
+      "category": "Sport",
+      "text": "Ile minut czystej gry trwa mecz NBA?",
+      "answers": [
+        "48",
+        "40"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-spo-14",
+      "category": "Sport",
+      "text": "Który klub ma najwięcej tytułów mistrza Polski w piłce nożnej?",
+      "answers": [
+        "Ruch Chorzów",
+        "Legia Warszawa"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-spo-15",
+      "category": "Sport",
+      "text": "W jakim sporcie walczy się na tatami?",
+      "answers": [
+        "Judo",
+        "Szermierka"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-spo-16",
+      "category": "Sport",
+      "text": "W jakiej dyscyplinie wykonuje się skok „axel”?",
+      "answers": [
+        "Gimnastyka artystyczna",
+        "Łyżwiarstwo figurowe"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-spo-17",
+      "category": "Sport",
+      "text": "Ile dołków ma standardowe pole golfowe?",
+      "answers": [
+        "18",
+        "12"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-kul-01",
+      "category": "Kultura",
+      "text": "Kto napisał „Starego człowieka i morze”?",
+      "answers": [
+        "Ernest Hemingway",
+        "John Steinbeck"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-kul-02",
+      "category": "Kultura",
+      "text": "Kto namalował „Guernicę”?",
+      "answers": [
+        "Joan Miró",
+        "Pablo Picasso"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-kul-03",
+      "category": "Kultura",
+      "text": "Kto skomponował „Bolero”?",
+      "answers": [
+        "Claude Debussy",
+        "Maurice Ravel"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-kul-04",
+      "category": "Kultura",
+      "text": "Kto napisał wiersz „Lokomotywa”?",
+      "answers": [
+        "Julian Tuwim",
+        "Konstanty Ildefons Gałczyński"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-kul-05",
+      "category": "Kultura",
+      "text": "Kto namalował „Szał uniesień”?",
+      "answers": [
+        "Władysław Podkowiński",
+        "Jacek Malczewski"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-kul-06",
+      "category": "Kultura",
+      "text": "Kto napisał „Opowieści z Narnii”?",
+      "answers": [
+        "C.S. Lewis",
+        "Philip Pullman"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-kul-07",
+      "category": "Kultura",
+      "text": "Kto wyreżyserował „Rejs”?",
+      "answers": [
+        "Andrzej Kondratiuk",
+        "Marek Piwowski"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-kul-08",
+      "category": "Kultura",
+      "text": "Kto napisał i zaśpiewał „Imagine”?",
+      "answers": [
+        "Paul McCartney",
+        "John Lennon"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-kul-09",
+      "category": "Kultura",
+      "text": "Kto namalował „Trwałość pamięci” z rozpływającymi się zegarami?",
+      "answers": [
+        "Salvador Dalí",
+        "René Magritte"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-kul-10",
+      "category": "Kultura",
+      "text": "Kto napisał „Opowieść wigilijną”?",
+      "answers": [
+        "Charles Dickens",
+        "Mark Twain"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-kul-11",
+      "category": "Kultura",
+      "text": "Jak nazywa się kapitan łodzi podwodnej Nautilus?",
+      "answers": [
+        "Kapitan Nemo",
+        "Kapitan Hak"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-kul-12",
+      "category": "Kultura",
+      "text": "Kto wyreżyserował „Pulp Fiction”?",
+      "answers": [
+        "Guy Ritchie",
+        "Quentin Tarantino"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-kul-13",
+      "category": "Kultura",
+      "text": "Kto jest autorem „Iliady”?",
+      "answers": [
+        "Wergiliusz",
+        "Homer"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-kul-14",
+      "category": "Kultura",
+      "text": "Kto skomponował muzykę do „Gwiezdnych wojen”?",
+      "answers": [
+        "John Williams",
+        "Hans Zimmer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-kul-15",
+      "category": "Kultura",
+      "text": "Kto napisał „Zemstę”?",
+      "answers": [
+        "Aleksander Fredro",
+        "Ignacy Krasicki"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "s4-kul-16",
+      "category": "Kultura",
+      "text": "Kto stworzył komiks o Tytusie, Romku i A’Tomku?",
+      "answers": [
+        "Janusz Christa",
+        "Henryk Jerzy Chmielewski"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "s4-kul-17",
+      "category": "Kultura",
+      "text": "Który zespół nagrał „Smells Like Teen Spirit”?",
+      "answers": [
+        "Pearl Jam",
+        "Nirvana"
+      ],
+      "correct": 1
+    }
+  ]
+}
