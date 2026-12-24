@@ -144,6 +144,21 @@ public class GameService {
 		return change(me.room(), now -> engine.placeBet(requireGame(me.room()), me.player().id(), bet, now));
 	}
 
+	/**
+	 * Saves the player's current, not placed choice. Private to the player, so no version bump and no event:
+	 * the public state does not change.
+	 */
+	public void draftBet(AuthenticatedPlayer me, BetRequest request) {
+		Bet bet = request == null ? Bet.of(null, null) : Bet.of(request.onA(), request.onB());
+		Room room = me.room();
+		synchronized (room) {
+			if (room.status() == RoomStatus.CLOSED) {
+				throw new RoomNotFoundException();
+			}
+			engine.draftBet(requireGame(room), me.player().id(), bet);
+		}
+	}
+
 	public GameStateDto withdrawBet(AuthenticatedPlayer me) {
 		return change(me.room(), now -> engine.withdrawBet(requireGame(me.room()), me.player().id()));
 	}

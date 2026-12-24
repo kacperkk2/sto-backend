@@ -77,6 +77,7 @@ interface MyStateDto {                                // private, for the token 
   cardDecided: boolean;                               // in CARDS: already played a card or passed
   myCard: PlayedCard | null;                          // own card of this round (also during CARDS)
   myBet: Bet | null;
+  myDraft: Bet | null;     // own current choice not placed yet, while canBet
   canBet: boolean;
   canChangeBet: boolean;                              // in BETTING: own bet can be taken back (DELETE bet)
   mustGoAllIn: boolean;                               // va banque target (event or card), everyone in ALL_IN
@@ -121,6 +122,7 @@ type ErrorCode = 'ROOM_NOT_FOUND' | 'ROOM_CLOSED' | 'NICK_TAKEN' | 'UNAUTHORIZED
 | POST | `/rooms/{code}/rounds/current/card/pass` | card player | → `GameStateDto` (no card this round) | 409 NOT_YOUR_TURN / INVALID_STATE |
 | POST | `/rooms/{code}/rounds/current/va-banque-target` | chooser | `{targetId}` → `GameStateDto` | 409 NOT_YOUR_TURN / INVALID_STATE, 400 |
 | POST | `/rooms/{code}/rounds/current/bet` | participant | `Bet` → `GameStateDto` | 409 NOT_YOUR_TURN / ALREADY_BET / INVALID_STATE, 400 (sum, step, va banque ≠ 100/0) |
+| PUT | `/rooms/{code}/rounds/current/bet/draft` | participant | `Bet` → 204 (saves the current, not placed choice; becomes the bet at the timeout; private: no version bump, no event) | 409 NOT_YOUR_TURN / ALREADY_BET / INVALID_STATE, 400 (as `bet`) |
 | DELETE | `/rooms/{code}/rounds/current/bet` | participant | → `GameStateDto` (takes back the own bet to change it) | 409 NOT_YOUR_TURN / INVALID_STATE (not BETTING, no own bet, open bet) |
 | POST | `/rooms/{code}/rounds/current/copy` | copy actor | `{targetId}` → `GameStateDto` (takes over that bet; reveals once all copy actors decided) | 409 NOT_YOUR_TURN / INVALID_STATE (not COPY_PICK, already decided), 400 |
 | POST | `/rooms/{code}/rounds/current/keep` | copy actor | → `GameStateDto` (keeps the own bet; reveals once all copy actors decided) | 409 NOT_YOUR_TURN / INVALID_STATE (not COPY_PICK, already decided) |
@@ -154,10 +156,10 @@ type ErrorCode = 'ROOM_NOT_FOUND' | 'ROOM_CLOSED' | 'NICK_TAKEN' | 'UNAUTHORIZED
 
 - **CARDS** (regular rounds only, when a participant still holds cards): everyone with cards plays one (`card`) or passes (`card/pass`), without seeing the others' choices; ends early once all decided, on timeout who did not decide passes. Then the played cards are used up (also those without effect), become public in `playedCards` and add their effects; the same effect twice on one player counts once. A PEEK card of a player who bets first (a PEEK target or the OPEN_BET event leader) is `voided`: used up, no effect.
 - **VA_BANQUE_PICK:** if the chooser misses the time, the target is random.
-- **OPEN_BET** (when `openBettorIds` is not empty): the open bettors bet at the same time, bindingly; if one misses the time, they get 50/50 (random 100/0 if they must go all in). When the phase ends, the event leader's bet becomes public (`openBets`) and each PEEK target's bet reaches only the peeking player (`seenBets`).
+- **OPEN_BET** (when `openBettorIds` is not empty): the open bettors bet at the same time, bindingly; if one misses the time, they get the auto bet (see Missed bet). When the phase ends, the event leader's bet becomes public (`openBets`) and each PEEK target's bet reaches only the peeking player (`seenBets`).
 - **BETTING:** ends early once everyone has acted. Until then a player may take back their own bet (`DELETE bet`) and counts as not done again, except binding open bets and Blitz card targets after their own deadline.
 - **Blitz card:** targets bet until `blitzEndsAt` = phase start + min(betSeconds, 15) (in the phase where they bet: OPEN_BET or BETTING), then they get the auto bet; the phase goes on for the others.
-- **Missed bet:** at the end of BETTING a missing bet becomes 50/50. Who must go all in (`allInIds`) instead gets a random 100/0.
+- **Missed bet (auto bet):** a missing bet becomes the player's draft (`PUT bet/draft`, or a bet taken back with `DELETE bet` and not changed since). Without a draft: 50/50, or a random 100/0 for who must go all in (`allInIds`; a draft that is not 100/0 is ignored for them). `PlayerResult.auto` stays `true` either way.
 - **COPY_PICK** (when `copyActorIds` is not empty): each copy actor (who bet like everyone) either copies another participant's bet (`copy`) or keeps their own (`keep`); on timeout who did not decide keeps their own. The BLIND_COPY event's actor decides blind, COPY card players see everyone's bets (`seenBets`). A copy takes the target's own bet (no chains). Everyone else waits.
 - **Points:**
   - `gain = stake on the correct answer × (player in doubledIds ? 2 : 1)`; the multiplier is the player's own, also for a copied bet.

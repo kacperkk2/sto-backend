@@ -68,6 +68,8 @@ public class Round {
 	/** Bets placed by players (or assigned on timeout), in the order they came. */
 	private final Map<String, Bet> bets = new LinkedHashMap<>();
 	private final Set<String> autoBets = new HashSet<>();
+	/** Current, not placed choice of players (slider, picked answer); becomes their bet at the timeout. */
+	private final Map<String, Bet> drafts = new HashMap<>();
 	private Map<String, PlayerResult> results = Map.of();
 
 	Round(int number, boolean tiebreak, List<String> participantIds, Question question, RoundEvent event) {
@@ -400,9 +402,22 @@ public class Round {
 		}
 	}
 
+	/** Takes back the bet; it stays as the draft until the player changes it. */
 	void removeBet(String playerId) {
-		bets.remove(playerId);
+		Bet bet = bets.remove(playerId);
 		autoBets.remove(playerId);
+		if (bet != null) {
+			drafts.put(playerId, bet);
+		}
+	}
+
+	void putDraft(String playerId, Bet bet) {
+		drafts.put(playerId, bet);
+	}
+
+	/** Current choice of a player who has not bet yet; empty once the bet is placed. */
+	public Optional<Bet> draftOf(String playerId) {
+		return isDone(playerId) ? Optional.empty() : Optional.ofNullable(drafts.get(playerId));
 	}
 
 	boolean isAutoBet(String playerId) {

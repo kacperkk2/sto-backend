@@ -180,6 +180,25 @@ public class GameEngine {
 		}
 	}
 
+	/**
+	 * Remembers the player's current choice that is not placed yet (slider position, picked answer). The
+	 * others see nothing; at the timeout the draft becomes the player's bet instead of 50/50 (see
+	 * {@link #autoBet}).
+	 */
+	public void draftBet(Game game, String playerId, Bet bet) {
+		Round round = requireRound(game, null);
+		if (!round.isParticipant(playerId)) {
+			throw new NotYourTurnException("You do not take part in this round");
+		}
+		boolean bettingNow = round.phase() == RoundPhase.BETTING
+				|| (round.phase() == RoundPhase.OPEN_BET && round.isOpenBettor(playerId));
+		if (!bettingNow) {
+			throw new InvalidStateException("You cannot bet now, phase is " + round.phase());
+		}
+		requireValidBet(round, playerId, bet);
+		round.putDraft(playerId, bet);
+	}
+
 	private static void requireValidBet(Round round, String playerId, Bet bet) {
 		if (round.isDone(playerId)) {
 			throw new AlreadyBetException();
@@ -191,7 +210,7 @@ public class GameEngine {
 
 	/**
 	 * Takes back the own bet to change it: the player counts as not done again (an unchanged bet at the
-	 * timeout becomes the auto bet). Not for binding open bets nor after the own blitz time.
+	 * timeout becomes the auto bet, unless the player changes the draft). Not for binding open bets nor after the own blitz time.
 	 */
 	public void withdrawBet(Game game, String playerId) {
 		Round round = requireRound(game, RoundPhase.BETTING);
@@ -441,9 +460,17 @@ public class GameEngine {
 		return round.event() == RoundEvent.BLITZ ? Math.min(seconds, BLITZ_BET_SECONDS) : seconds;
 	}
 
-	/** 50/50, or a random 100/0 for who must go all in. */
+	/**
+	 * The player's current choice ({@link #draftBet}, or a bet taken back to change it) when there is one,
+	 * otherwise 50/50, or a random 100/0 for who must go all in.
+	 */
 	private Bet autoBet(Round round, String playerId) {
-		if (!round.mustGoAllIn(playerId)) {
+		boolean allIn = round.mustGoAllIn(playerId);
+		Bet draft = round.draftOf(playerId).orElse(null);
+		if (draft != null && (!allIn || draft.isAllIn())) {
+			return draft;
+		}
+		if (!allIn) {
 			return Bet.HALF;
 		}
 		return random.nextBoolean() ? Bet.ALL_A : Bet.ALL_B;

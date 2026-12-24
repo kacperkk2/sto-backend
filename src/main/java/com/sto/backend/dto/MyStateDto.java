@@ -22,6 +22,8 @@ import com.sto.backend.room.Room;
  * @param cardDecided    in {@code CARDS}: already played a card or passed
  * @param myCard         own card played in this round (also during {@code CARDS}), {@code null} when none
  * @param myBet          own bet, once placed
+ * @param myDraft        own current choice not placed yet ({@code PUT bet/draft}, or a bet taken back), while
+ *                       {@code canBet}; becomes the bet at the timeout
  * @param canBet         may place a bet right now
  * @param canChangeBet   may take back the own bet ({@code DELETE bet}) to place it again
  * @param mustGoAllIn    only 100/0 bets are accepted (va banque target, Va banque card target, All in round)
@@ -43,6 +45,7 @@ public record MyStateDto(
 		boolean cardDecided,
 		PlayedCard myCard,
 		Bet myBet,
+		Bet myDraft,
 		boolean canBet,
 		boolean canChangeBet,
 		boolean mustGoAllIn,
@@ -61,7 +64,7 @@ public record MyStateDto(
 			List<Card> hand = game == null ? List.of() : game.hand(id);
 			Round round = game == null || game.isFinished() ? null : game.currentRound();
 			if (round == null || !round.isParticipant(id)) {
-				return new MyStateDto(id, room.isHost(id), false, hand, false, false, null, null, false, false, false,
+				return new MyStateDto(id, room.isHost(id), false, hand, false, false, null, null, null, false, false, false,
 						false, null, false, false, false, null, Map.of());
 			}
 			RoundPhase phase = round.phase();
@@ -83,6 +86,7 @@ public record MyStateDto(
 					cards && round.hasDecidedCard(id),
 					myCard,
 					round.betOf(id).orElse(null),
+					canBet ? round.draftOf(id).orElse(null) : null,
 					canBet,
 					phase == RoundPhase.BETTING && round.canChangeBet(id),
 					round.mustGoAllIn(id),

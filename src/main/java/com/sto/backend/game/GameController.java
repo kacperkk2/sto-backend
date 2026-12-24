@@ -1,10 +1,12 @@
 package com.sto.backend.game;
 
+import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.sto.backend.auth.AuthenticatedPlayer;
@@ -66,6 +68,12 @@ public class GameController {
 	@PostMapping("/rounds/current/bet")
 	public GameStateDto bet(@CurrentPlayer AuthenticatedPlayer me, @RequestBody(required = false) BetRequest request) {
 		return gameService.placeBet(me, request);
+	}
+
+	@PutMapping("/rounds/current/bet/draft")
+	@ResponseStatus(HttpStatus.NO_CONTENT)
+	public void draftBet(@CurrentPlayer AuthenticatedPlayer me, @RequestBody(required = false) BetRequest request) {
+		gameService.draftBet(me, request);
 	}
 
 	@DeleteMapping("/rounds/current/bet")
