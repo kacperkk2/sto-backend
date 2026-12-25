@@ -21,7 +21,7 @@ import com.sto.backend.game.QuestionBank;
 @Service
 public class RoomService {
 
-	static final int MAX_NICK_LENGTH = 20;
+	static final int MAX_NICK_LENGTH = 16;
 	static final int MAX_BOTS_PER_REQUEST = 50;
 
 	private final RoomRepository repository;
